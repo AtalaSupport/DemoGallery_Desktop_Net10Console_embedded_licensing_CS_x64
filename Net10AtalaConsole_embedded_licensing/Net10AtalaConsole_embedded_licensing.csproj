@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Atalasoft.dotImage.AtalasoftLicenseCompiler.x64" Version="2026.2.5.130" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Atalasoft.dotImage">
+      <HintPath>C:\Program Files (x86)\Atalasoft\DotImage 2026.2\bin\10.0\x64\Atalasoft.dotImage.dll</HintPath>
+    </Reference>
+    <Reference Include="Atalasoft.dotImage.Lib">
+      <HintPath>C:\Program Files (x86)\Atalasoft\DotImage 2026.2\bin\10.0\x64\Atalasoft.dotImage.Lib.dll</HintPath>
+    </Reference>
+    <Reference Include="Atalasoft.Shared">
+      <HintPath>C:\Program Files (x86)\Atalasoft\DotImage 2026.2\bin\10.0\x64\Atalasoft.Shared.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="images\Tiger.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
